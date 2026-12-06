@@ -12,7 +12,7 @@ See repositoorium sisaldab isiklike ja grupitöö DACA õppeprojekte. Olen varas
 * **Andmete ühendamine ja puhastamine (SQL, Python / `pandas`):** tabelite ühendamine, kontroll, vigaste või puuduvate kirjete eemaldamine ning analüüs.
 * **Kliendianalüüs ja segmenteerimine (RFM):** ostukäitumise, kliendiväärtuse, korduvostude ja riskiklientide tuvastamine.
 * **Visuaalne aruandlus ja automatiseerimine (Power BI, Pythoni ETL, Git/GitHub):** interaktiivsete töölaudade loomine, korduvate töövoogude korrastamine, tulemuste dokumenteerimine ja esitlemine äriotsuste toetamiseks.
-* **AI oli läbivalt abiliseks koodide, graafikute jms loomisel ja kontrollimisel. 
+* **AI** oli läbivalt abiliseks koodide, graafikute jms loomisel ja kontrollimisel. 
 
 ## Oskused
  
