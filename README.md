@@ -1,8 +1,6 @@
 # DACA Portfoolio
  
-**Programm:** Data Analyst Career Accelerator (DACA)
-**Osaleja:** Kertu Läänemägi	
-**Kestus:** 21.09.-04.12.2026
+|         Data Analyst Career Accelerator (DACA)         |                 **Kertu Läänemägi**         |          21.09.-04.12.2026           |
  
 ## Kirjeldus
  
